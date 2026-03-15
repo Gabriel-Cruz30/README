@@ -5,7 +5,7 @@ Estudante iniciando em programação.
 Olá! Meu nome é Gabriel e estou começando na área de tecnologia.
 
 ## Área de interesse:
-Phyton 
+Phyton
 
 ## Contato
 - E-mail:
