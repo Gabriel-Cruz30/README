@@ -1,6 +1,6 @@
 # README
 Estudante iniciando em programação.
-# Gabriel Soares
+# Gabriel Cruz
 
 Olá! Meu nome é Gabriel e estou começando na área de tecnologia.
 
